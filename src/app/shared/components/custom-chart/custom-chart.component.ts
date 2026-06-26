@@ -50,13 +50,13 @@ export class CustomChartComponent implements OnChanges {
         type: this.chartType,
         height: 350,
         toolbar: { show: false },
-        animations: {
-          enabled: true,
-          easing: 'easeinout',
-          speed: 600,
-          animateGradually: { enabled: true, delay: 150 },
-          dynamicAnimation: { enabled: true, speed: 350 }
-        }
+        // animations: {
+        //   enabled: true,
+        //   easing: 'easeinout',
+        //   speed: 600,
+        //   animateGradually: { enabled: true, delay: 150 },
+        //   dynamicAnimation: { enabled: true, speed: 350 }
+        // }
       },
       title: {
         text: this.title,
@@ -98,7 +98,7 @@ export class CustomChartComponent implements OnChanges {
         fontSize: "12px",
         fontWeight: 500,
         labels: { colors: "#444" },
-        markers: { width: 16, height: 16, radius: 6 }
+        markers: { }
       },
       plotOptions: {
         bar: {
